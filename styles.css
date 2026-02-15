@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffc1e3, #ffe6f5, #fff0f7);
+  color: #444;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #ff66b2, #ff99cc);
+  color: white;
+  box-shadow: 0 10px 40px rgba(255, 105, 180, 0.4);
+}
+
+header h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+}
+
+header h2 {
+  margin: 15px 0;
+  font-weight: 300;
+}
+
+header p {
+  font-style: italic;
+}
+
+/* NAV */
+nav {
+  background: rgba(255,255,255,0.8);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ff3399;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #cc0066;
+  text-shadow: 0 0 10px #ff99cc;
+}
+
+/* SECTION */
+section {
+  padding: 90px 20px;
+  text-align: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5rem;
+  color: #ff3399;
+  margin-bottom: 25px;
+}
+
+/* HOME IMAGE */
+.Home img {
+  margin-top: 30px;
+  width: 300px;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(255, 105, 180, 0.5);
+  transition: 0.4s ease;
+}
+
+.Home img:hover {
+  transform: scale(1.07);
+}
+
+/* ABOUT */
+.About p {
+  line-height: 1.9;
+  font-size: 1.1rem;
+  background: rgba(255,255,255,0.6);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(255,105,180,0.2);
+}
+
+/* GALLERY */
+.Galery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.Galery img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(255, 105, 180, 0.4);
+  transition: 0.4s;
+}
+
+.Galery img:hover {
+  transform: scale(1.1) rotate(1deg);
+}
+
+/* CONTACT */
+.Contact ul {
+  list-style: none;
+}
+
+.Contact li {
+  margin: 20px 0;
+}
+
+.Contact a {
+  text-decoration: none;
+  color: #ff3399;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: 0.3s;
+}
+
+.Contact a:hover {
+  color: #cc0066;
+  text-shadow: 0 0 8px #ff99cc;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(135deg, #ff66b2, #ff99cc);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
+
+/* Floating Hearts Animation */
+body::after {
+  content: "💖 💕 💗 💓 💞";
+  position: fixed;
+  bottom: -50px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 25px;
+  animation: floatHearts 8s linear infinite;
+  opacity: 0.3;
+}
+
+@keyframes floatHearts {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-120vh); }
+}
